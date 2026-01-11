@@ -1,0 +1,34 @@
+# Batcave Theme for Ghostty
+# Inspired by the Batcomputer's iconic cyan glow
+
+# Background & Foreground
+background = #0a0a0f
+foreground = #c5d0e6
+
+# Cursor
+cursor-color = #00d9ff
+cursor-text = #06060a
+
+# Selection
+selection-background = #0a8a8a
+selection-foreground = #ffffff
+
+# Normal colors (0-7)
+palette = 0=#1a1a2e
+palette = 1=#ff3333
+palette = 2=#00ff88
+palette = 3=#ffb000
+palette = 4=#00b8d9
+palette = 5=#a855f7
+palette = 6=#0a8a8a
+palette = 7=#c5d0e6
+
+# Bright colors (8-15)
+palette = 8=#2d2d44
+palette = 9=#ff6666
+palette = 10=#66ffaa
+palette = 11=#ffcc00
+palette = 12=#00d9ff
+palette = 13=#c084fc
+palette = 14=#00d9d9
+palette = 15=#ffffff

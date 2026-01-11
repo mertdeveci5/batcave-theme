@@ -1,0 +1,44 @@
+{
+  "name": "batcave-theme",
+  "displayName": "Batcave",
+  "description": "A dark theme inspired by the Batcomputer's iconic cyan glow. Deep cave darkness with tech-forward cyan accents.",
+  "version": "1.0.2",
+  "publisher": "mertdeveci",
+  "author": {
+    "name": "Mert Deveci"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mertdeveci/batcave-theme"
+  },
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "batcave",
+    "batman",
+    "cyan",
+    "terminal",
+    "developer"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Batcave",
+        "uiTheme": "vs-dark",
+        "path": "./themes/batcave-color-theme.json"
+      }
+    ]
+  },
+  "galleryBanner": {
+    "color": "#0a0a0f",
+    "theme": "dark"
+  }
+}
