@@ -8,6 +8,7 @@ A dark theme inspired by the Batcomputer's iconic cyan glow. Deep cave darkness 
 
 - **VS Code / Cursor** - Full editor theme with syntax highlighting
 - **Ghostty** - Terminal color scheme
+- **Zed** - Full editor, UI, and integrated terminal theme
 
 ## Color Palette
 
@@ -52,6 +53,33 @@ theme = batcave
 ```
 
 Restart Ghostty to apply.
+
+### Zed
+
+**Local theme:**
+
+```bash
+mkdir -p ~/.config/zed/themes
+cp zed/themes/batcave.json ~/.config/zed/themes/
+```
+
+Then select **Batcave** with `Cmd+K Cmd+T`, or set it in
+`~/.config/zed/settings.json`:
+
+```json
+{
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Batcave"
+  }
+}
+```
+
+Restart Zed after adding the local theme for the first time.
+
+**Development extension:** Run `zed: install dev extension` from the command
+palette and select this repository's `zed` directory.
 
 ## Links
 
