@@ -12,16 +12,24 @@ A dark theme inspired by the Batcomputer's iconic cyan glow. Deep cave darkness 
 
 ## Color Palette
 
-| Role | Color | Hex |
-|------|-------|-----|
-| Background | ![#0a0a0f](https://via.placeholder.com/12/0a0a0f/0a0a0f.png) | `#0a0a0f` |
-| Foreground | ![#c5d0e6](https://via.placeholder.com/12/c5d0e6/c5d0e6.png) | `#c5d0e6` |
-| Cyan (Primary) | ![#00d9ff](https://via.placeholder.com/12/00d9ff/00d9ff.png) | `#00d9ff` |
-| Teal | ![#0a8a8a](https://via.placeholder.com/12/0a8a8a/0a8a8a.png) | `#0a8a8a` |
-| Green | ![#00ff88](https://via.placeholder.com/12/00ff88/00ff88.png) | `#00ff88` |
-| Amber | ![#ffb000](https://via.placeholder.com/12/ffb000/ffb000.png) | `#ffb000` |
-| Red | ![#ff3333](https://via.placeholder.com/12/ff3333/ff3333.png) | `#ff3333` |
-| Purple | ![#a855f7](https://via.placeholder.com/12/a855f7/a855f7.png) | `#a855f7` |
+| Role | Hex |
+|------|-----|
+| Background | `#0b0d13` |
+| Text | `#c9d3e6` |
+| Muted text | `#8b95ab` |
+| Comments, suggestions | `#5f6a80` |
+| Cyan (the glow) | `#45cdf5` |
+| Gold | `#e6b450` |
+| Green | `#62d39c` |
+| Blue | `#76a9ff` |
+| Violet | `#b494f4` |
+| Red | `#f2687c` |
+
+One hero colour, the cyan glow; everything else is quieter. Every text colour
+clears 4.5:1 on the background, and the dimmest grey clears 3.5:1.
+
+All Ghostty, Rex and Zed files are built from one palette in `build.py`:
+edit it there, then run `python3 build.py --check`.
 
 ## Installation
 
@@ -42,7 +50,11 @@ cp -r vscode ~/.vscode/extensions/batcave-theme
 cp -r vscode ~/.cursor/extensions/batcave-theme
 ```
 
-### Ghostty
+### Ghostty and Rex
+
+In Rex, run **Import Theme File** from the command palette and pick `ghostty/batcave`.
+
+In Ghostty:
 
 ```bash
 # Copy theme
