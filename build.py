@@ -18,34 +18,34 @@ ROOT = Path(__file__).resolve().parent
 # amber kept as the one contrasting colour.
 
 # Surfaces, darkest to lightest.
-BG       = "#0b1017"   # editor and terminal
-BG_DEEP  = "#080c12"   # title bar, status bar
-SURFACE  = "#0e141d"   # sidebars, tab bar
-RAISED   = "#131b26"   # popovers, active tab, hovered rows
-LINE     = "#1a2433"   # borders, current line
-LINE_HI  = "#24324a"   # focused borders, selected rows
+BG       = "#080c12"   # editor and terminal
+BG_DEEP  = "#06090e"   # title bar, status bar
+SURFACE  = "#0c121b"   # sidebars, tab bar
+RAISED   = "#121a26"   # popovers, active tab, hovered rows
+LINE     = "#1a2536"   # borders, current line
+LINE_HI  = "#26354d"   # focused borders, selected rows
 
 # Text: one blue family, brightest for what matters.
-FG       = "#a6cdec"   # body text
-FG_HI    = "#d4ebff"
-MUTED    = "#7397b8"
-FAINT    = "#4f6f8e"   # comments, autosuggestions, line numbers
+FG       = "#c4e4ff"   # body text
+FG_HI    = "#ecf7ff"
+MUTED    = "#86acd0"
+FAINT    = "#5a7da0"   # comments, autosuggestions, line numbers
 
 # Accents.
-CYAN     = "#5fd0f5"   # cursor, focus, keywords
-CYAN_DIM = "#2f6f94"
-GOLD     = "#e5b578"   # Phosphor Archive's amber: numbers, warnings
-RED      = "#d99a6a"   # errors stay warm, like the original
-GREEN    = "#7fd6c9"   # a blue-leaning teal, so success still reads
-BLUE     = "#8fb0f0"
-VIOLET   = "#a9b4ff"
-TEAL     = "#6cc3e0"
+CYAN     = "#62dcff"   # cursor, focus, keywords
+CYAN_DIM = "#2f7aa3"
+GOLD     = "#f5c47a"   # Phosphor Archive's amber: numbers, warnings
+RED      = "#ff9e6e"   # errors stay warm, like the original
+GREEN    = "#7ee8d8"   # a blue-leaning teal, so success still reads
+BLUE     = "#93bbff"
+VIOLET   = "#b8b8ff"
+TEAL     = "#6fd0f0"
 
-SELECTION = "#163955"
+SELECTION = "#1a4366"
 
 ANSI = [
-    "#10202d", "#cf9a5f", "#5fb8e6", "#5fd0f5", "#76a1e6", "#7cc3ef", "#a1bdff", "#83bae7",  # 0-7
-    "#3d6385", "#e5b578", "#7ccdf4", "#8fe0fb", "#95bbfc", "#9ad6fb", "#b8d1ff", "#cbeeff",  # 8-15
+    "#111d2b", "#ff9e6e", "#5cc4ff", "#62dcff", "#7fa8ff", "#8ad0ff", "#b0c4ff", "#9cc8ee",  # 0-7
+    "#45698c", "#ffc98a", "#86d6ff", "#98ecff", "#a8c8ff", "#acdeff", "#c8d8ff", "#ecf7ff",  # 8-15
 ]
 
 
@@ -158,7 +158,7 @@ def zed() -> dict:
         "editor.gutter.background": BG, "editor.subheader.background": SURFACE,
         "editor.active_line.background": a("#ffffff", 0.03),
         "editor.highlighted_line.background": a(CYAN, 0.06),
-        "editor.line_number": "#34506b", "editor.active_line_number": CYAN,
+        "editor.line_number": "#3a5878", "editor.active_line_number": CYAN,
         "editor.invisible": LINE_HI, "editor.wrap_guide": LINE,
         "editor.active_wrap_guide": LINE_HI,
         "editor.indent_guide": LINE, "editor.indent_guide_active": LINE_HI,
